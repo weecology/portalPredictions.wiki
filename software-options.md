@@ -7,13 +7,13 @@ Here's a list of packages that might do the kind of state space modeling we'd wa
   * Disadvantages: we'd have to write the particle filter ourselves
 * a custom model in **[Stan](http://mc-stan.org)**
   * Advantages: highly efficient MCMC, flexibility to put whatever we want in the likelihood
-  * Disadvantages: we have to write the whole likelihood function in Stan code. Need to restrict ourselves to tractable likelihoods
+  * Disadvantages: we have to write the whole likelihood function in Stan code. Need to restrict ourselves to tractable likelihoods. 
 * **pomp**
-  * Advantages: can write the model in R or C, many built-in fitting methods (SMC, PMCMC, ABC, etc.). Can fit a larger range of models than Stan
+  * Advantages: can write the model in R or C, many built-in fitting methods (SMC, PMCMC, ABC, etc.). Can fit a larger range of models than Stan (e.g. continuous time population models with discrete numbers of interacting individuals)
   * Disadvantages: most included methods need to use Monte Carlo methods for all aspects of inference; can't always add shortcuts by marginalizing things out. Will probably be much slower than Stan for the class of models where they overlap
 * **KFAS** ?
 * **INLA** ?
 
 Here's a list of packages that do state space modeling that I think we can rule out for one reason or another:
 
-* **MARSS** assumes Gaussian errors
+* **MARSS** assumes Gaussian errors, which is basically incompatible with the rodent count data
