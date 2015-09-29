@@ -3,13 +3,13 @@ I (Dave) thought it would be a good idea to list some options for software packa
 Here's a list of packages that might do the kind of state space modeling we'd want:
 
 * **mistnet** plus a particle filter
-  * Advantages: automatically 
-  * Disadvantages: we'd have to write the particle filter ourselves
-* a custom model in **[Stan](http://mc-stan.org)**
-  * Advantages: highly efficient MCMC, flexibility to put whatever we want in the likelihood
-  * Disadvantages: we have to write the whole likelihood function in Stan code. Need to restrict ourselves to tractable likelihoods. 
+  * Advantages: This is the only package on the list with a good way to learn about nonlinear relationships
+  * Disadvantages: we'd have to write the particle filter ourselves. Mistnet also has a lot of hyperparameters, and probably isn't as well-tested as Stan or pomp.
+* **Stan**
+  * Advantages: highly efficient MCMC, can fit any model with a tractable likelihood
+  * Disadvantages: Can't fit models with intractable likelihoods
 * **pomp**
-  * Advantages: can write the model in R or C, many built-in fitting methods (iterated filtering, particle MCMC, approximate Bayesian computation, etc.). Can fit a larger range of models than Stan (e.g. continuous time population models with discrete numbers of interacting individuals)
+  * Advantages: can write the model in R or C, many built-in fitting methods (iterated filtering, particle MCMC, approximate Bayesian computation, etc.). Can fit a larger range of models than Stan (e.g. continuous time population models with discrete numbers of interacting individuals) because the likelihood doesn't have to be tractable
   * Disadvantages: most included methods need to use Monte Carlo methods for all aspects of inference; can't always add shortcuts by marginalizing things out. Will probably be much slower than Stan for the class of models where they overlap
 * **KFAS**
   * Advantages: *Possibly* simpler than Stan or pomp?
