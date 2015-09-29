@@ -14,7 +14,9 @@ Here's a list of packages that might do the kind of state space modeling we'd wa
 * **KFAS**
   * Advantages: *Possibly* simpler than Stan or pomp?
   * Disadvantages: limited formula interface?
-* **INLA** ?
+* **INLA**
+  * Advantages: No Monte Carlo needed, so possibly very efficient
+  * Disadvantages: INLA is an approximation. [Need to "trick" the package into fitting the model](http://www.r-inla.org/faq#TOC-I-have-a-complicated-state-space-model-can-this-be-fitted-using-INLA-); same for [multinomial data](http://www.r-inla.org/faq#TOC-I-have-multinomial-data-but-I-cannot-find-the-multinomial-likelihood-isn-t-it-available-).
 
 Here's a list of packages that do state space modeling that I think we can rule out for one reason or another:
 
