@@ -11,7 +11,9 @@ Here's a list of packages that might do the kind of state space modeling we'd wa
 * **pomp**
   * Advantages: can write the model in R or C, many built-in fitting methods (SMC, PMCMC, ABC, etc.). Can fit a larger range of models than Stan (e.g. continuous time population models with discrete numbers of interacting individuals)
   * Disadvantages: most included methods need to use Monte Carlo methods for all aspects of inference; can't always add shortcuts by marginalizing things out. Will probably be much slower than Stan for the class of models where they overlap
-* **KFAS** ?
+* **KFAS**
+  * Advantages: *Possibly* simpler than Stan or pomp?
+  * Disadvantages: limited formula interface?
 * **INLA** ?
 
 Here's a list of packages that do state space modeling that I think we can rule out for one reason or another:
