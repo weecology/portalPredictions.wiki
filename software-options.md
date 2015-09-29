@@ -8,7 +8,9 @@ Here's a list of packages that might do the kind of state space modeling we'd wa
 * a custom model in **[Stan](http://mc-stan.org)**
   * Advantages: highly efficient MCMC, flexibility to put whatever we want in the likelihood
   * Disadvantages: we have to write the whole likelihood function in Stan code. Also, MCMC might not be the best tool for long time series (particle filters might be better).
-* **pomp** ?
+* **pomp**
+  * Advantages: can write the model in R or C, many built-in fitting methods (SMC, PMCMC, ABC, etc.)
+  * Disadvantages: most included methods need to use Monte Carlo methods for all aspects of inference; can't always add shortcuts by marginalizing things out
 * **KFAS** ?
 * **INLA** ?
 
