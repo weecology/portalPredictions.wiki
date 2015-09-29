@@ -1,4 +1,4 @@
-I (Dave) thought it would be a good idea to list some options for software packages we could use.  Right now, I'm leaning toward Stan or pomp if we don't need adaptive nonlinearities, or mistnet if we do.  It looks like we'd run into limitations pretty fast with the other packages.
+I (Dave) thought it would be a good idea to list some options for software packages we could use.  Right now, I'm leaning toward Stan or pomp if we don't need adaptive nonlinearities, or mistnet if we do.  If Stan is flexible enough for the models we're interested in, it could be orders of magnitude faster than pomp.  It looks like we'd run into limitations pretty fast with the other packages.
 
 Here's a list of packages that might do the kind of state space modeling we'd want:
 
