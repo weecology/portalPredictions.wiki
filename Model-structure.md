@@ -10,8 +10,6 @@
 
 # Process model
 
-## Process
-
 * Do we want an actual population dynamics model with growth rates and carrying capacities and stuff, or just let the state diffuse according to a simpler model? Population dynamic model is more ecologically informative, but could be *much* harder to get working.
 
 * How should we deal with potential nonlinearities and interactions in the process model? E.g., what functional form should rodents' response to temperature have?
