@@ -14,7 +14,7 @@
 
 * How should we deal with potential nonlinearities and interactions in the process model? E.g., what functional form should rodents' response to temperature have?
 
-* How should we build in annual cycling? By integrating over environmental conditions or by 
+* How should we build in annual cycling? By integrating over environmental conditions or with something simpler like simple periodic forcing?
 
 * Discrete population sizes or not?  Discrete population sizes won't work in Stan, because it can't sample discrete latent variables and there's no good way to marginalize them out.
 
