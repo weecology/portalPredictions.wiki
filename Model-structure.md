@@ -18,8 +18,6 @@
 
 * How should we build in annual cycling? By integrating over environmental conditions or by 
 
-## Modeling approach
-
 * Discrete population sizes or not?  Discrete population sizes won't work in Stan, because it can't sample discrete latent variables and there's no good way to marginalize them out.
 
 * Do we track the lives of individual rodents (probably not) or just keep track of populations/densities?
