@@ -15,5 +15,4 @@ whether the model can figure out what functional form to use or if we have to as
 
 The likelihood function describes the probability of observing the data under a specific model and set of parameters.  Tractable likelihoods can be calculated easily. So, the likelihood of 10 heads and 10 tails is .5^10 * .5^10 for a fair coin, and might be .2^10 * .8^10 for a biased coin.
 
-dave.harris [11:10 AM]
 When things are independent and all the important bits are observed without error, likelihoods tend to be tractable.  But the population dynamics might not follow those rules.  Maybe the population spiked and crashed 5 times between observations.  Maybe it stayed constant the whole time.  Maybe it did something else.  Calculating the likelihood exactly would require integrating over ​*all*​ of those possibilities, which is generally intractable.
