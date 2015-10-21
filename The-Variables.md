@@ -14,5 +14,5 @@
 |----|----|----|----|
 |Precip | Two rainy seasons | el nino, la nina, global weather patters | climate change|
 | NDVI | Two greenups |  dependent on precip amount | shrub encroachment |
-|Habitat (the shrubs) | None | None | Theory: Increase in shrub cover is driving the decadal change in rodents |
+|Habitat (the shrubs) | Green up in the summer | None | Theory: Increase in shrub cover is driving the decadal change in rodents |
 |Predation | No data | | |
