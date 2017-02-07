@@ -2,9 +2,9 @@ Forecasts will be held in csv files in a common format. Any model must produce f
 Columns of the csv file are as follows:  
 
 `date`: the date the model was run on. 'YYYY-MM-DD'  
-`forecastMonth`: the month of a prediction  (will be depreciated in the future)  
-`forecastYear`: the year of a prediction   (will be depreciated in the future)  
-`newMoonID`: the new moon ID of the prediction (new moon 1 is the first sample in 1977)  
+`forecastmonth`: the month of a prediction  (will be depreciated in the future)  
+`forecastyear`: the year of a prediction   (will be depreciated in the future)  
+`NewMoonNumber`: the new moon ID of the prediction (new moon 1 is the first sample in 1977)  
 `model`: the name of the model  
 `currency`: the type  of value being predicted. Valid values are:   `c('abundance','richness','biomass','energy')`
 
