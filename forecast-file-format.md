@@ -1,7 +1,7 @@
 Forecasts will be held in csv files in a common format. Any model must produce forecasts in this format, and any comparison script should expect to see them in this format. Forecasts can be in their own files, the filename of which can be anything.   
 Columns of the csv file are as follows:  
 
-`date`: the date the model was run on. 'YYYY-MM-DD'  
+`date`: the date the model was run on. In the format `'YYYY-MM-DD'`    
 `forecastmonth`: the month of a prediction  (will be depreciated in the future)  
 `forecastyear`: the year of a prediction   (will be depreciated in the future)  
 `NewMoonNumber`: the new moon ID of the prediction (new moon 1 is the first sample in 1977)  
