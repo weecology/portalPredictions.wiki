@@ -13,7 +13,7 @@ Columns of the csv file are as follows:
 `species`: the species being predicted. Value are all the rodent species codes (`c('DM','DL','OM'..etc)`) or `'total'` for the combined prediction of all species. 
 
 `estimate`: the  mean value of the prediction  
-`lowerPI`: the lower bound of the predicted 95% CI  
-`upperPI`: the upper bound of the predicted 95% CI    
+`lowerPI`: the lower bound of the predicted 90% CI  
+`upperPI`: the upper bound of the predicted 90% CI    
 
 Note that `currency`, `level`, and `species` are the 3 unique things which models will be compared with. ie. a model predicting level: all, currency: abundance, species: all will only be compared against models making those same predictions.
