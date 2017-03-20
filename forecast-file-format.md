@@ -8,7 +8,7 @@ Columns of the csv file are as follows:
 `model`: the name of the model  
 `currency`: the type  of value being predicted. Valid values are:   `c('abundance','richness','biomass','energy')`
 
-`level`: the spatial level of the site being predicted. Valid values are:   `c('All','Control','FullExclosure','KratExclosure','Plot1','Plot2',...,'Plot24')`  
+`level`: the spatial level of the site being predicted. Valid values are:   `c('All','Controls','FullExclosure','KratExclosure','Plot1','Plot2',...,'Plot24')`  
 
 `species`: the species being predicted. Value are all the rodent species codes (`c('DM','DL','OM'..etc)`) or `'total'` for the combined prediction of all species. 
 
