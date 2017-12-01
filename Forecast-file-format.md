@@ -1,4 +1,4 @@
-Forecasts will be held in csv files in a common format. Any model must produce forecasts in this format, and any comparison script should expect to see them in this format. Forecasts must be saved to a file in tmp that ends in `[modelname][level]forecasts.csv`. `modelname` can be anything, but `level` must be one of the approved levels, and `forecasts.csv` must be exact. It must also generate a list of AIC values, also with specific column names, saved to a file in tmp named `[modelname][level]forecasts_model_aic.csv`.   
+Forecasts will be held in csv files in a common format. Any model must produce forecasts in this format, and any comparison script should expect to see them in this format. Forecasts must be saved to a file in tmp that ends in `[modelname]forecasts.csv`. `modelname` can be anything, but `forecasts.csv` must be exact. It must also generate a list of AIC values, also with specific column names, saved to a file in tmp named `[modelname]forecasts_model_aic.csv`.   
 
 #### Columns of the `forecasts.csv` file are as follows:  
 
